@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/0908869905/Gardening-Festival-main.git"
+    "url": "git+https://github.com/RickLee67/ordering-system.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/0908869905/Gardening-Festival-main/issues"
+    "url": "https://github.com/RickLee67/ordering-system/issues"
   },
-  "homepage": "https://github.com/0908869905/Gardening-Festival-main#readme",
+  "homepage": "https://github.com/RickLee67/ordering-system#readme",
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-label": "^2.1.8",

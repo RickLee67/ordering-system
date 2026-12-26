@@ -45,7 +45,7 @@
 - [x] CSP Headers：在 4 個 HTML（index/customer/kitchen/queue）加入 `<meta http-equiv="Content-Security-Policy">`
 - [x] CSP 策略允許 Google Fonts、PeerJS 信令伺服器（0.peerjs.com）、SVG data URI、PWA Service Worker
 - [x] 建立 TESTING.md：P2P 多設備同步測試指引（BroadcastChannel、PeerJS、離線重連、密碼相容性、CSP 驗證）
-- [x] 更新 git remote URL 到 `https://github.com/0908869905/ordering-system.git`
+- [x] 更新 git remote URL 到 `https://github.com/RickLee67/ordering-system.git`
 - [x] `npm run build` 通過（零錯誤）
 - [x] 已 push 到遠端
 
